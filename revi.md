@@ -50,7 +50,7 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 
 - Zona `.featured` (`#encuentro-egresados`) entre la franja "SME UNA Puno. Formando…" y "Próximas actividades": franja azul oscuro con curvas del Titicaca, flyer principal, los dos días del evento, ponentes y botones.
 - **Agregar un ponente:** guardar su flyer en `img/` y copiar un `<button class="spk">` dentro de `.fe-spk`, en la fila propia `.fe-speakers` (nombre, título de la charla y día). Hay tres ponentes en tres columnas; si llega un cuarto, la fila quedaría 3 + 1: pasar a 2 columnas (`grid-template-columns:repeat(2,minmax(0,1fr))` en `.fe-speakers .fe-spk`) para que queden 2 + 2.
-- La zona incluye: el botón "Ver flyer del campeonato" dentro de la tarjeta de la Jornada Deportiva (`.fe-link`) y el panel del curso pre-Simposio "Descifrando la caja negra (software)", del Ing. Yovani Achata Flores, del 26 de noviembre al 2 de diciembre (`.fe-course`, con los flyers del curso y del temario en `.fc-docs`).
+- La zona incluye el botón "Ver flyer del campeonato" dentro de la tarjeta de la Jornada Deportiva (`.fe-link`). El panel `.fe-course` (curso previo al simposio, con flyer y temario en `.fc-docs`) ya no está en el HTML porque el curso de Yovani Achata terminó; el CSS se conserva para reutilizarlo con otro curso o actividad previa.
 - Los teléfonos de informes que aparecen en los flyers del curso y del campeonato no se copian al texto de la web.
 - En Actividades, la tarjeta del encuentro enlaza a `index.html#encuentro-egresados` ("Ver detalles") y el curso tiene su propia tarjeta en el carrusel.
 - Mientras la zona exista, el Encuentro de Egresados no va en el carrusel de Inicio (para no repetirlo), pero sí en el de Actividades.
@@ -70,12 +70,12 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 - Ya no quedan espacios para foto vacíos. El encabezado de Únete y la tarjeta "Únete al chapter" de Inicio usan `img/grupo-visita-mina.webp` (foto grupal recortada sin el marco ni el logo del original).
 - Fechas por confirmar: día exacto de ASIMET Mining Titans (noviembre de 2026) y II Encuentro de SME en Cusco.
 - Confirmado: la foto del auditorio del Colegio de Ingenieros (`img/cip.webp`) y la foto con el roll-up banner (`img/arequipa-banner.webp`) son del viaje a Arequipa.
-- El taller del 9 de noviembre (explotación subterránea, Ing. Marco Atamari Sagua) ya se realizó: pasó de "Próximas actividades" a "Lo que hicimos este año". Hoy hay 9 tarjetas (3 filas completas), así que ninguna usa `.exp.wide`.
+- Hoy "Lo que hicimos este año" tiene 10 tarjetas en 3 columnas: las dos más recientes con `.exp.wide` (curso Descifrando la caja negra y taller del 9 de noviembre) ocupan 2 columnas, así que quedan 4 filas completas (2+1, 2+1, 3, 3). En 2 columnas o en celular `.wide` no se estira. Al sumar o quitar tarjetas, mantener que las filas cierren (con 3 columnas: la suma de columnas de todas las tarjetas debe ser múltiplo de 3).
 - El webinar del 12 de noviembre (software minero, Ing. Yovani Achata Flores) y el conversatorio del 16 de noviembre (minería en Australia, Ing. José Fernando Cedeño) ya se realizaron: pasaron de "Próximas actividades" a "Ponencias y talleres" en `actividades.html`.
-- Próximas actividades vigentes (24 de noviembre de 2026): curso pre-Simposio (26 de noviembre al 2 de diciembre) y I Encuentro de Egresados (4 y 5 de diciembre). ASIMET Mining Titans ya terminó y está en "Lo que hicimos este año". El webinar de voladuras (21 de noviembre) y el conversatorio con Hellen Gamarra (23 de noviembre) ya están en "Ponencias y talleres".
-- En Inicio, el curso pre-Simposio también va en el carrusel (además de la zona destacada) para que "Próximas actividades" no quede casi vacía.
-- El carrusel de Inicio tiene la clase `.track.few` (centra las tarjetas cuando son pocas, solo en pantallas de más de 640 píxeles). Quitarla cuando vuelva a tener 3 tarjetas o más.
-- Al pasar una actividad a "Lo que hicimos", mantener un total de tarjetas que cierre filas de 3 (si sobra una, destacar la más reciente con `.exp.wide`).
+- Próximas actividades vigentes (2 de diciembre de 2026): I Encuentro de Egresados (4 y 5 de diciembre), que se promociona en la zona destacada de Inicio y en el carrusel de Actividades. El curso pre-Simposio, ASIMET Mining Titans, el taller del 9 de noviembre, el webinar de voladuras (21 de noviembre) y el conversatorio con Hellen Gamarra (23 de noviembre) ya pasaron.
+- En Inicio, el carrusel de "Próximas actividades" solo tiene la tarjeta "Próximamente" mientras no haya otra actividad con fecha: lleva `.track.few` y las flechas se ocultan solas (`.carousel:has(.track.few) .car-btn`).
+- `.track.few` centra las tarjetas cuando son pocas (solo en pantallas de más de 640 píxeles). Quitarla cuando el carrusel vuelva a tener 3 tarjetas o más.
+- Después del 5 de diciembre de 2026: quitar la zona `.featured` de `index.html`, pasar el encuentro a "Lo que hicimos este año" y volver a revisar que las filas de la grilla cierren.
 
 ## Decisiones de contenido (respetarlas)
 

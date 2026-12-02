@@ -528,7 +528,7 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .exp.wide .body{padding:1.3rem 1.6rem 1.5rem}
 .exp.wide h3{font-size:1.6rem}
 .exp.wide p{font-size:1rem}
-@media (max-width:640px){.exp.wide{grid-column:auto}.exp.wide .cover{aspect-ratio:3/2}.exp.wide h3{font-size:1.35rem}}
+@media (max-width:980px){.exp.wide{grid-column:auto}.exp.wide .cover{aspect-ratio:3/2}.exp.wide .body{padding:1.15rem 1.3rem 1.3rem}.exp.wide h3{font-size:1.3rem}.exp.wide p{font-size:.95rem}}
 
 /* grillas cuya última fila incompleta queda centrada */
 .grid3.fill-center{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
@@ -610,3 +610,4 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .fe-grid{grid-template-rows:auto 1fr auto auto}
 .fe-body{align-self:start}
 @media (max-width:900px){.fe-grid{grid-template-rows:none}}
+.carousel:has(.track.few) .car-btn{display:none}
