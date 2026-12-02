@@ -49,7 +49,7 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 ## Evento principal destacado (Inicio)
 
 - Zona `.featured` (`#encuentro-egresados`) entre la franja "SME UNA Puno. Formando…" y "Próximas actividades": franja azul oscuro con curvas del Titicaca, flyer principal, los dos días del evento, ponentes y botones.
-- **Agregar un ponente:** guardar su flyer en `img/` y copiar un `<button class="spk">` dentro de `.fe-spk`, en la fila propia `.fe-speakers` (nombre, título de la charla y día). Hay tres ponentes en tres columnas; si llega un cuarto, la fila quedaría 3 + 1: pasar a 2 columnas (`grid-template-columns:repeat(2,minmax(0,1fr))` en `.fe-speakers .fe-spk`) para que queden 2 + 2.
+- **Agregar un ponente:** guardar su flyer en `img/` y copiar un `<button class="spk">` dentro de `.fe-spk`, en la fila propia `.fe-speakers` (nombre, título de la charla y día). Hoy hay cuatro ponentes en dos columnas (2 + 2). Con un número impar, el último quedaría solo: pasar a 3 columnas (`repeat(3,…)` en `.fe-speakers .fe-spk`) si son 3 o 6, o dejar 2 columnas si son pares.
 - La zona incluye el botón "Ver flyer del campeonato" dentro de la tarjeta de la Jornada Deportiva (`.fe-link`). El panel `.fe-course` (curso previo al simposio, con flyer y temario en `.fc-docs`) ya no está en el HTML porque el curso de Yovani Achata terminó; el CSS se conserva para reutilizarlo con otro curso o actividad previa.
 - Los teléfonos de informes que aparecen en los flyers del curso y del campeonato no se copian al texto de la web.
 - En Actividades, la tarjeta del encuentro enlaza a `index.html#encuentro-egresados` ("Ver detalles") y el curso tiene su propia tarjeta en el carrusel.
