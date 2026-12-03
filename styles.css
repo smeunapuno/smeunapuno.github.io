@@ -634,18 +634,20 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .cima-x{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .9rem;border:0;border-radius:6px;background:rgba(255,255,255,.12);color:#fff;font:700 .85rem 'Roboto',sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .2s}
 .cima-x:hover{background:rgba(255,255,255,.22)}
 .cima-x svg{width:16px;height:16px}
-.cima-hero{position:relative;overflow:hidden;color:#fff;padding:3.6rem 0 4rem;background:linear-gradient(135deg,#061a2c 0%,#0a2e50 55%,#0b4675 100%)}
-.cima-hero .topo-bg{position:absolute;pointer-events:none;width:880px;opacity:.6;--tc:rgba(143,211,247,.20);--ti:rgba(143,211,247,.14);--to:rgba(190,214,47,.35);--oi:1;--oo:1;--wc:1.1}
-.cima-hero .topo-bg.a{right:-280px;top:-280px;transform:rotate(14deg)}
-.cima-hero .topo-bg.b{left:-380px;bottom:-400px;transform:rotate(-18deg)}
-.cima-herogrid{position:relative;z-index:1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:3.2rem;align-items:center}
-.cima-logo{width:clamp(200px,24vw,300px);aspect-ratio:1;border-radius:28px;background:#fff;padding:14px;box-shadow:0 28px 60px rgba(0,0,0,.4)}
-.cima-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.cima-hero{position:relative;overflow:hidden;color:#fff;background:#061a2c}
+.cima-bannerwrap{position:relative;background:#0a2a4a}
+.cima-bannerwrap::after{content:'';position:absolute;left:0;right:0;bottom:0;height:min(120px,22%);background:linear-gradient(to bottom,rgba(6,26,44,0),#061a2c)}
+.cima-banner{display:block;width:100%;height:auto;aspect-ratio:1600/592;max-height:min(560px,62vh);object-fit:cover;object-position:50% 38%}
+.cima-strip{position:relative;overflow:hidden;padding:.2rem 0 2.6rem;background:linear-gradient(180deg,#061a2c 0%,#0a2e50 100%)}
+.cima-strip .topo-bg{position:absolute;pointer-events:none;width:880px;opacity:.55;--tc:rgba(143,211,247,.20);--ti:rgba(143,211,247,.14);--to:rgba(190,214,47,.35);--oi:1;--oo:1;--wc:1.1}
+.cima-strip .topo-bg.a{right:-300px;top:-420px;transform:rotate(14deg)}
+.cima-strip .topo-bg.b{left:-420px;bottom:-520px;transform:rotate(-18deg)}
+.cima-head{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 2rem}
 .cima-kicker{font:700 .78rem 'Roboto',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
-.cima-head h2{color:#fff;font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.06;margin:.7rem 0 .6rem}
-.cima-lema{color:rgba(255,255,255,.92);font-size:1.2rem}
+.cima-head h2{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;color:#fff}
+.cima-lema{color:rgba(255,255,255,.92);font-size:1.15rem}
 .cima-lema b{color:var(--lime);letter-spacing:.06em}
-.cima-meta{list-style:none;margin:1.3rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;color:rgba(255,255,255,.92)}
+.cima-meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;color:rgba(255,255,255,.92)}
 .cima-meta li{display:inline-flex;align-items:center;gap:.5rem}
 .cima-meta svg{width:20px;height:20px;color:var(--lime);flex-shrink:0}
 .cima-sec{padding:3.4rem 0}
@@ -676,14 +678,18 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .cima-foot{background:#0a1d30;color:rgba(255,255,255,.75);padding:1.4rem 0;font-size:.9rem}
 .cima-foot .wrap{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
 @media (max-width:900px){
-  .cima-herogrid{grid-template-columns:1fr;gap:1.8rem;justify-items:start}
   .cima-two{grid-template-columns:1fr;gap:2rem}
   .cima-feats > li{flex-basis:calc((100% - 18px) / 2)}
 }
 @media (max-width:600px){
-  .cima-hero{padding:2.4rem 0 2.8rem}
+  .cima-strip{padding-bottom:2rem}
   .cima-feats > li{flex-basis:100%}
   .cima-sec{padding:2.4rem 0}
   .cima-x span{display:none}
 }
 @media (prefers-reduced-motion:reduce){.cima.on{animation:none}.ev-teaser{transition:none}}
+@media (max-width:900px){
+  .cima-head{flex-direction:column;align-items:flex-start;gap:.6rem}
+  .cima-head h2{position:static;width:auto;height:auto;margin:.1rem 0 .1rem;overflow:visible;clip:auto;white-space:normal;font-size:clamp(1.7rem,6.4vw,2.4rem);line-height:1.1}
+  .cima-banner{max-height:none}
+}
