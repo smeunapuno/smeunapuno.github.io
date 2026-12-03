@@ -628,7 +628,7 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 @keyframes cimaIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .cima:focus{outline:0}
 .cima-bar{position:sticky;top:0;z-index:5;background:#0a1d30;border-bottom:1px solid rgba(255,255,255,.1)}
-.cima-barin{display:flex;align-items:center;justify-content:space-between;height:60px}
+.cima-barin{display:flex;align-items:center;justify-content:space-between;height:56px}
 .cima-brand{color:#fff;font:500 1.05rem 'Roboto',sans-serif;letter-spacing:.14em}
 .cima-brand b{color:var(--lime);font-weight:700}
 .cima-x{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .9rem;border:0;border-radius:6px;background:rgba(255,255,255,.12);color:#fff;font:700 .85rem 'Roboto',sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .2s}
@@ -636,101 +636,60 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .cima-x svg{width:16px;height:16px}
 .cima-hero{position:relative;overflow:hidden;color:#fff;background:#061a2c}
 .cima-bannerwrap{position:relative;background:#0a2a4a}
-.cima-bannerwrap::after{content:'';position:absolute;left:0;right:0;bottom:0;height:min(120px,22%);background:linear-gradient(to bottom,rgba(6,26,44,0),#061a2c)}
-.cima-banner{display:block;width:100%;height:auto;aspect-ratio:1600/592;max-height:min(560px,62vh);object-fit:cover;object-position:50% 38%}
-.cima-strip{position:relative;overflow:hidden;padding:.2rem 0 2.6rem;background:linear-gradient(180deg,#061a2c 0%,#0a2e50 100%)}
+.cima-bannerwrap::after{content:'';position:absolute;left:0;right:0;bottom:0;height:min(100px,24%);background:linear-gradient(to bottom,rgba(6,26,44,0),#061a2c)}
+.cima-banner{display:block;width:100%;height:auto;aspect-ratio:1600/592;max-height:min(400px,46vh);object-fit:cover;object-position:50% 38%}
+.cima-strip{position:relative;overflow:hidden;padding:.1rem 0 1.4rem;background:linear-gradient(180deg,#061a2c 0%,#0a2e50 100%)}
 .cima-strip .topo-bg{position:absolute;pointer-events:none;width:880px;opacity:.55;--tc:rgba(143,211,247,.20);--ti:rgba(143,211,247,.14);--to:rgba(190,214,47,.35);--oi:1;--oo:1;--wc:1.1}
 .cima-strip .topo-bg.a{right:-300px;top:-420px;transform:rotate(14deg)}
 .cima-strip .topo-bg.b{left:-420px;bottom:-520px;transform:rotate(-18deg)}
-.cima-head{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 2rem}
-.cima-kicker{font:700 .78rem 'Roboto',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.cima-head{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.8rem}
+.cima-kicker{font:700 .76rem 'Roboto',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
 .cima-head h2{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;color:#fff}
-.cima-lema{color:rgba(255,255,255,.92);font-size:1.15rem}
+.cima-lema{color:rgba(255,255,255,.92);font-size:1.05rem}
 .cima-lema b{color:var(--lime);letter-spacing:.06em}
-.cima-meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;color:rgba(255,255,255,.92)}
-.cima-meta li{display:inline-flex;align-items:center;gap:.5rem}
-.cima-meta svg{width:20px;height:20px;color:var(--lime);flex-shrink:0}
-.cima-sec{padding:3.4rem 0}
-.cima-sec.alt{background:var(--soft)}
-.cima-sec h3{font-size:1.7rem;color:var(--title-blue);margin-bottom:.7rem}
-.cima-sec p{max-width:62ch}
-.cima-h{margin-bottom:1.4rem !important}
-.cima-two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
-.cima-eje{background:var(--card);border-radius:14px;padding:1.6rem 1.8rem;border-left:5px solid var(--lime);box-shadow:var(--shadow)}
-.cima-eje span{font:700 .74rem 'Roboto',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.cima-eje h3{margin:.3rem 0 .5rem}
-.cima-feats{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
-.cima-feats > li{flex:0 0 calc((100% - 36px) / 3)}
-.cima-feats li{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border-radius:12px;padding:1.2rem 1.3rem;box-shadow:var(--shadow);border-top:4px solid var(--blue)}
-.cima-feats li:nth-child(even){border-top-color:var(--lime)}
-.cima-feats .ci{flex-shrink:0;width:44px;height:44px;border-radius:10px;background:var(--soft);color:var(--title-blue);display:flex;align-items:center;justify-content:center}
-.cima-feats .ci svg{width:24px;height:24px}
-.cima-feats h4{font:700 1.18rem 'Alegreya',Georgia,serif;color:var(--ink);margin-bottom:.25rem}
-.cima-feats p{font-size:.95rem;color:var(--text)}
-.cima-chips{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
-.cima-chips li{padding:.4rem .85rem;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font-size:.92rem;font-weight:500}
-.cima-for{margin:.4rem 0 0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.5rem}
-.cima-soc{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.4rem}
-.cima-soc a{padding:.55rem 1rem;border-radius:8px;background:var(--card);color:var(--title-blue);font-weight:700;text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .2s}
-.cima-soc a:hover{box-shadow:inset 0 0 0 1.5px var(--blue)}
-.cima-contact{margin-top:.4rem}
-.cima-tag{margin-top:1.2rem;font:700 1.3rem 'Alegreya',Georgia,serif;color:var(--title-blue)}
-.cima-foot{background:#0a1d30;color:rgba(255,255,255,.75);padding:1.4rem 0;font-size:.9rem}
-.cima-foot .wrap{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.cima-meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;color:rgba(255,255,255,.92);font-size:.95rem}
+.cima-meta li{display:inline-flex;align-items:center;gap:.45rem}
+.cima-meta svg{width:18px;height:18px;color:var(--lime);flex-shrink:0}
+.cima-fbbtn{padding:.45rem .9rem;font-size:.8rem}
+.cima-main{padding:1.8rem 0 2.2rem}
+.cima-cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:2.6rem;align-items:start}
+.cima-lead{max-width:none;margin:0 0 .9rem;font-size:1rem}
+.cima-eje{max-width:none;margin:0 0 .4rem;padding:.15rem 0 .15rem 1rem;border-left:4px solid var(--lime);color:var(--ink)}
+.cima-eje b{color:var(--title-blue)}
+.cima-info h3{font-size:1.1rem;color:var(--title-blue);margin:1.3rem 0 .55rem}
+.cima-inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1.4rem}
+.cima-inc li{display:flex;align-items:center;gap:.65rem;color:var(--ink);font-weight:500}
+.cima-inc .ci{flex-shrink:0;width:32px;height:32px;border-radius:8px;background:var(--soft);color:var(--title-blue);display:flex;align-items:center;justify-content:center}
+.cima-inc .ci svg{width:18px;height:18px}
+.cima-prog{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cima-prog li{display:grid;grid-template-columns:170px 1fr;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.cima-prog b{color:var(--title-blue);font-weight:700}
+.cima-note{max-width:none;margin:.45rem 0 0;font-size:.86rem;color:var(--muted)}
+.cima-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.cima-chips li{padding:.3rem .75rem;border-radius:999px;background:var(--soft);color:var(--ink);font-size:.88rem;font-weight:500}
+.cima-side{background:var(--card);border-radius:14px;padding:1.3rem 1.3rem 1.2rem;box-shadow:var(--shadow);border-top:5px solid var(--lime);text-align:center}
+.cima-side h3{font-size:1.25rem;color:var(--title-blue);margin:0 0 .8rem}
+.cima-side img{display:block;width:200px;height:200px;margin:0 auto .6rem;border-radius:10px;box-shadow:0 0 0 1px var(--line)}
+.cima-scan{margin:0 0 .9rem;font-size:.9rem;color:var(--muted)}
+.cima-more{max-width:none;margin:1rem 0 .6rem;font-size:.85rem;color:var(--text);line-height:1.5}
+.cima-also{max-width:none;margin:.2rem 0 0;font-size:.85rem;color:var(--muted)}
+.cima-also a{color:var(--title-blue)}
+.cima-tag{max-width:none;margin:.7rem 0 0;font:700 1.1rem 'Alegreya',Georgia,serif;color:var(--title-blue)}
+.cima-foot{background:#0a1d30;color:rgba(255,255,255,.75);padding:.9rem 0;font-size:.88rem}
+.cima-foot .wrap{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between}
 @media (max-width:900px){
-  .cima-two{grid-template-columns:1fr;gap:2rem}
-  .cima-feats > li{flex-basis:calc((100% - 18px) / 2)}
+  .cima-head{flex-direction:column;align-items:flex-start;gap:.5rem}
+  .cima-head h2{position:static;width:auto;height:auto;margin:.1rem 0;overflow:visible;clip:auto;white-space:normal;font-size:clamp(1.6rem,6vw,2.2rem);line-height:1.1}
+  .cima-banner{max-height:none}
+  .cima-cols{grid-template-columns:1fr;gap:1.8rem}
+  .cima-side{max-width:420px}
 }
-@media (max-width:600px){
-  .cima-strip{padding-bottom:2rem}
-  .cima-feats > li{flex-basis:100%}
-  .cima-sec{padding:2.4rem 0}
+@media (max-width:640px){
+  .cima-inc{grid-template-columns:1fr}
+  .cima-prog li{grid-template-columns:1fr;gap:.1rem}
+  .cima-side img,.cima-scan{display:none}
+  .cima-side h3{margin-bottom:.9rem}
+  .cima-side .btn{width:100%}
   .cima-x span{display:none}
 }
 @media (prefers-reduced-motion:reduce){.cima.on{animation:none}.ev-teaser{transition:none}}
-@media (max-width:900px){
-  .cima-head{flex-direction:column;align-items:flex-start;gap:.6rem}
-  .cima-head h2{position:static;width:auto;height:auto;margin:.1rem 0 .1rem;overflow:visible;clip:auto;white-space:normal;font-size:clamp(1.7rem,6.4vw,2.4rem);line-height:1.1}
-  .cima-banner{max-height:none}
-}
-
-/* presentación del CIMA: datos rápidos, programa, altiplano y QR */
-.cima-fbbtn{padding:.5rem 1rem;font-size:.82rem}
-.cima-facts{background:#0a2e50;color:#fff}
-.cima-facts ul{list-style:none;margin:0;padding:1.3rem 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
-.cima-facts li{display:flex;flex-direction:column;gap:.1rem}
-.cima-facts b{font:700 2.2rem/1.1 'Alegreya',Georgia,serif;color:var(--lime)}
-.cima-facts span{font:500 .8rem 'Roboto',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.85)}
-.cima-feats{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr))}
-.cima-feats > li{flex:none}
-.cima-days{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.cima-days li{background:var(--card);border-radius:12px;padding:1.3rem 1.4rem 1.4rem;box-shadow:var(--shadow);border-top:4px solid var(--blue)}
-.cima-days li:nth-child(2){border-top-color:var(--lime)}
-.cima-days .dd{display:block;font:700 .8rem 'Roboto',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--title-blue);margin-bottom:.4rem}
-.cima-days p{font-size:1rem;color:var(--text)}
-.cima-note{margin-top:1rem;font-size:.92rem;color:var(--muted)}
-.cima-alti{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}
-.cima-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
-.cima-tags li{padding:.6rem 1.1rem;border-radius:10px;background:var(--soft);border-left:4px solid var(--lime);color:var(--ink);font-weight:700}
-.cima-nextgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:3rem;align-items:center}
-.cima-chip{padding:.55rem 1rem;border-radius:8px;background:var(--card);color:var(--title-blue);font-weight:700;text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .2s}
-.cima-chip:hover{box-shadow:inset 0 0 0 1.5px var(--blue)}
-.cima-chip.cima-primary{background:var(--blue);color:#fff;box-shadow:none}
-.cima-chip.cima-primary:hover{background:var(--blue-d)}
-.cima-qr{text-align:center;background:var(--card);border-radius:16px;padding:1.6rem 1.4rem 1.7rem;box-shadow:var(--shadow);border-top:5px solid var(--lime)}
-.cima-sec .cima-qr h3{font-size:1.45rem;margin-bottom:.9rem}
-.cima-qr img{display:block;width:240px;height:240px;margin:0 auto .9rem;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
-.cima-qr p{margin:0 auto 1.1rem;font-size:.95rem;color:var(--text)}
-@media (max-width:900px){
-  .cima-facts ul{grid-template-columns:repeat(2,1fr);padding:1.1rem 0}
-  .cima-days{grid-template-columns:1fr}
-  .cima-alti,.cima-nextgrid{grid-template-columns:1fr;gap:1.6rem}
-  .cima-qr{max-width:420px}
-}
-@media (max-width:700px){
-  .cima-feats{grid-template-columns:1fr !important}
-  .cima-qr img{display:none}
-  .cima-qr p{display:none}
-  .cima-qr{padding:1.3rem 1.3rem 1.4rem}
-  .cima-qr .btn{width:100%}
-}
