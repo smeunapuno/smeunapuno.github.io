@@ -579,7 +579,7 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 @media (max-width:560px){.fe-days{grid-template-columns:1fr}.fe-spk{grid-template-columns:1fr}.featured{padding:3.2rem 0 3.6rem}}
 
 /* evento principal: enlace dentro de un día, y panel del curso previo */
-.fe-link{display:inline-flex;align-items:center;gap:.35rem;margin-top:.7rem;padding:0;border:0;background:none;cursor:zoom-in;font:700 .8rem 'Roboto',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
+.fe-link{display:inline-flex;align-items:center;gap:.35rem;margin-top:0;padding:0;border:0;background:none;cursor:zoom-in;font:700 .8rem 'Roboto',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
 .fe-link svg{width:14px;height:14px}
 .fe-link:hover{color:#fff}
 .fe-course{grid-area:course;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2.4rem;align-items:center;margin-top:1.4rem;padding:1.8rem 2rem;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-top:4px solid var(--lime)}
@@ -611,3 +611,8 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .fe-body{align-self:start}
 @media (max-width:900px){.fe-grid{grid-template-rows:none}}
 .carousel:has(.track.few) .car-btn{display:none}
+
+/* tarjetas de los días: clicables, con enlaces dentro */
+.fe-day[data-full]{cursor:zoom-in;transition:background .2s,transform .2s}
+.fe-day[data-full]:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.fe-links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.8rem}
