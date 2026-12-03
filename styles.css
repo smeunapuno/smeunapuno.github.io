@@ -616,3 +616,5 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .fe-day[data-full]{cursor:zoom-in;transition:background .2s,transform .2s}
 .fe-day[data-full]:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
 .fe-links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.8rem}
+.fe-day .fe-ins{margin-top:.9rem;padding:.6rem 1.1rem;font-size:.85rem}
+.fe-day .fe-ins + .fe-links{margin-top:.9rem}

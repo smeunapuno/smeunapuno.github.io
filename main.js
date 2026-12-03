@@ -47,6 +47,7 @@ document.querySelectorAll('.carousel').forEach(function(c){
   function open(src,alt){ im.src=src; im.alt=alt||''; lb.classList.add('on'); document.body.style.overflow='hidden'; }
   function close(){ lb.classList.remove('on'); document.body.style.overflow=''; im.src=''; }
   document.addEventListener('click',function(e){
+    if(e.target.closest('a[href]')) return;
     var el=e.target.closest('[data-full]'); if(!el) return; e.preventDefault();
     var img=el.querySelector('img'); open(el.getAttribute('data-full'), img?img.alt:'');
   });
