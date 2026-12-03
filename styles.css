@@ -647,47 +647,35 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .cima-head h2{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;color:#fff}
 .cima-lema{color:rgba(255,255,255,.92);font-size:1.05rem}
 .cima-lema b{color:var(--lime);letter-spacing:.06em}
-.cima-meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;color:rgba(255,255,255,.92);font-size:.95rem}
-.cima-meta li{display:inline-flex;align-items:center;gap:.45rem}
-.cima-meta svg{width:18px;height:18px;color:var(--lime);flex-shrink:0}
+.cima-meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;color:rgba(255,255,255,.92);font-size:.95rem}
+.cima-meta li + li::before{content:"·";margin-right:1.4rem;color:var(--lime);font-weight:700}
 .cima-fbbtn{padding:.45rem .9rem;font-size:.8rem}
 .cima-main{padding:1.8rem 0 2.2rem}
 .cima-cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:2.6rem;align-items:start}
 .cima-lead{max-width:none;margin:0 0 .9rem;font-size:1rem}
 .cima-eje{max-width:none;margin:0 0 .4rem;padding:.15rem 0 .15rem 1rem;border-left:4px solid var(--lime);color:var(--ink)}
 .cima-eje b{color:var(--title-blue)}
-.cima-info h3{font-size:1.1rem;color:var(--title-blue);margin:1.3rem 0 .55rem}
-.cima-inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1.4rem}
-.cima-inc li{display:flex;align-items:center;gap:.65rem;color:var(--ink);font-weight:500}
-.cima-inc .ci{flex-shrink:0;width:32px;height:32px;border-radius:8px;background:var(--soft);color:var(--title-blue);display:flex;align-items:center;justify-content:center}
-.cima-inc .ci svg{width:18px;height:18px}
-.cima-prog{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.cima-prog li{display:grid;grid-template-columns:170px 1fr;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
-.cima-prog b{color:var(--title-blue);font-weight:700}
-.cima-note{max-width:none;margin:.45rem 0 0;font-size:.86rem;color:var(--muted)}
-.cima-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
-.cima-chips li{padding:.3rem .75rem;border-radius:999px;background:var(--soft);color:var(--ink);font-size:.88rem;font-weight:500}
+.cima-info h3{font-size:1.1rem;color:var(--title-blue);margin:1.2rem 0 .3rem}
+.cima-plain{max-width:none;margin:0}
 .cima-side{background:var(--card);border-radius:14px;padding:1.3rem 1.3rem 1.2rem;box-shadow:var(--shadow);border-top:5px solid var(--lime);text-align:center}
 .cima-side h3{font-size:1.25rem;color:var(--title-blue);margin:0 0 .8rem}
 .cima-side img{display:block;width:200px;height:200px;margin:0 auto .6rem;border-radius:10px;box-shadow:0 0 0 1px var(--line)}
 .cima-scan{margin:0 0 .9rem;font-size:.9rem;color:var(--muted)}
-.cima-more{max-width:none;margin:1rem 0 .6rem;font-size:.85rem;color:var(--text);line-height:1.5}
-.cima-also{max-width:none;margin:.2rem 0 0;font-size:.85rem;color:var(--muted)}
+.cima-also{max-width:none;margin:1rem 0 0;font-size:.85rem;color:var(--muted)}
 .cima-also a{color:var(--title-blue)}
-.cima-tag{max-width:none;margin:.7rem 0 0;font:700 1.1rem 'Alegreya',Georgia,serif;color:var(--title-blue)}
 .cima-foot{background:#0a1d30;color:rgba(255,255,255,.75);padding:.9rem 0;font-size:.88rem}
 .cima-foot .wrap{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between}
 @media (max-width:900px){
   .cima-head{flex-direction:column;align-items:flex-start;gap:.5rem}
+  .cima-meta{flex-direction:column;gap:.15rem}
+  .cima-meta li + li::before{content:none}
   .cima-head h2{position:static;width:auto;height:auto;margin:.1rem 0;overflow:visible;clip:auto;white-space:normal;font-size:clamp(1.6rem,6vw,2.2rem);line-height:1.1}
   .cima-banner{max-height:none}
   .cima-cols{grid-template-columns:1fr;gap:1.8rem}
   .cima-side{max-width:420px}
 }
 @media (max-width:640px){
-  .cima-inc{grid-template-columns:1fr}
-  .cima-prog li{grid-template-columns:1fr;gap:.1rem}
-  .cima-side img,.cima-scan{display:none}
+      .cima-side img,.cima-scan{display:none}
   .cima-side h3{margin-bottom:.9rem}
   .cima-side .btn{width:100%}
   .cima-x span{display:none}
