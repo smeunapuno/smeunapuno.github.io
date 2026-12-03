@@ -668,7 +668,7 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
 .cima-feats h4{font:700 1.18rem 'Alegreya',Georgia,serif;color:var(--ink);margin-bottom:.25rem}
 .cima-feats p{font-size:.95rem;color:var(--text)}
 .cima-chips{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
-.cima-chips li{padding:.4rem .85rem;border-radius:999px;background:var(--soft);color:var(--ink);font-size:.92rem;font-weight:500}
+.cima-chips li{padding:.4rem .85rem;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font-size:.92rem;font-weight:500}
 .cima-for{margin:.4rem 0 0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.5rem}
 .cima-soc{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.4rem}
 .cima-soc a{padding:.55rem 1rem;border-radius:8px;background:var(--card);color:var(--title-blue);font-weight:700;text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .2s}
@@ -692,4 +692,45 @@ body.intro-on .aurora,body.intro-on #pcanvas{visibility:hidden}
   .cima-head{flex-direction:column;align-items:flex-start;gap:.6rem}
   .cima-head h2{position:static;width:auto;height:auto;margin:.1rem 0 .1rem;overflow:visible;clip:auto;white-space:normal;font-size:clamp(1.7rem,6.4vw,2.4rem);line-height:1.1}
   .cima-banner{max-height:none}
+}
+
+/* presentación del CIMA: datos rápidos, programa, altiplano y QR */
+.cima-fbbtn{padding:.5rem 1rem;font-size:.82rem}
+.cima-facts{background:#0a2e50;color:#fff}
+.cima-facts ul{list-style:none;margin:0;padding:1.3rem 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.cima-facts li{display:flex;flex-direction:column;gap:.1rem}
+.cima-facts b{font:700 2.2rem/1.1 'Alegreya',Georgia,serif;color:var(--lime)}
+.cima-facts span{font:500 .8rem 'Roboto',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.cima-feats{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cima-feats > li{flex:none}
+.cima-days{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cima-days li{background:var(--card);border-radius:12px;padding:1.3rem 1.4rem 1.4rem;box-shadow:var(--shadow);border-top:4px solid var(--blue)}
+.cima-days li:nth-child(2){border-top-color:var(--lime)}
+.cima-days .dd{display:block;font:700 .8rem 'Roboto',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--title-blue);margin-bottom:.4rem}
+.cima-days p{font-size:1rem;color:var(--text)}
+.cima-note{margin-top:1rem;font-size:.92rem;color:var(--muted)}
+.cima-alti{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}
+.cima-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.cima-tags li{padding:.6rem 1.1rem;border-radius:10px;background:var(--soft);border-left:4px solid var(--lime);color:var(--ink);font-weight:700}
+.cima-nextgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:3rem;align-items:center}
+.cima-chip{padding:.55rem 1rem;border-radius:8px;background:var(--card);color:var(--title-blue);font-weight:700;text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .2s}
+.cima-chip:hover{box-shadow:inset 0 0 0 1.5px var(--blue)}
+.cima-chip.cima-primary{background:var(--blue);color:#fff;box-shadow:none}
+.cima-chip.cima-primary:hover{background:var(--blue-d)}
+.cima-qr{text-align:center;background:var(--card);border-radius:16px;padding:1.6rem 1.4rem 1.7rem;box-shadow:var(--shadow);border-top:5px solid var(--lime)}
+.cima-sec .cima-qr h3{font-size:1.45rem;margin-bottom:.9rem}
+.cima-qr img{display:block;width:240px;height:240px;margin:0 auto .9rem;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+.cima-qr p{margin:0 auto 1.1rem;font-size:.95rem;color:var(--text)}
+@media (max-width:900px){
+  .cima-facts ul{grid-template-columns:repeat(2,1fr);padding:1.1rem 0}
+  .cima-days{grid-template-columns:1fr}
+  .cima-alti,.cima-nextgrid{grid-template-columns:1fr;gap:1.6rem}
+  .cima-qr{max-width:420px}
+}
+@media (max-width:700px){
+  .cima-feats{grid-template-columns:1fr !important}
+  .cima-qr img{display:none}
+  .cima-qr p{display:none}
+  .cima-qr{padding:1.3rem 1.3rem 1.4rem}
+  .cima-qr .btn{width:100%}
 }
