@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261203b">
+<link rel="stylesheet" href="styles.css?v=20261203d">
 <script>(function(){var t=null;try{t=localStorage.getItem('sme-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
 </head>
 <body class="intro-on">
@@ -108,7 +108,7 @@
   <div class="wrap">
     <h2 class="band-title">Próximas actividades</h2>
     <p class="band-sub">Actividades en las que ya puedes participar.</p>
-    <div class="carousel"><button class="car-btn prev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button class="car-btn next" type="button" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="track few"><article class="ev ev-teaser"><div class="img teaser"><img src="img/proximamente.svg" alt="Silueta de un próximo proyecto de SME UNA Puno" loading="lazy"></div><div class="body"><span class="tag">Proyecto SME UNA Puno</span><h3>Próximamente</h3><p>Estamos preparando un nuevo proyecto. Pronto daremos más detalles.</p></div></article></div></div>
+    <div class="carousel"><button class="car-btn prev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button class="car-btn next" type="button" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="track few"><article class="ev ev-teaser" data-cima role="button" tabindex="0" aria-haspopup="dialog" aria-label="Próximamente: descubre el nuevo proyecto"><div class="img teaser"><img src="img/proximamente.svg" alt="Silueta de un próximo proyecto de SME UNA Puno" loading="lazy"></div><div class="body"><span class="tag">Proyecto SME UNA Puno</span><h3>Próximamente</h3><p>Estamos preparando un nuevo proyecto. Pronto daremos más detalles.</p><span class="more">Descubre más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span></div></article></div></div>
     <div class="center"><a class="btn btn-blue" href="actividades.html">Ver todas las actividades</a></div>
   </div>
 </section><section class="features"><div class="wrap feat-grid">
@@ -148,7 +148,38 @@
     <div class="bottom"><span>© 2026 SME UNA Puno Student Chapter</span><span class="credit">Dirección y desarrollo por: Brandon Quispe Tapia<a href="https://www.linkedin.com/in/brandon-quispe-tapia/" target="_blank" rel="noopener" aria-label="LinkedIn de Brandon Quispe Tapia"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4v12H4zM6 2.8a2.2 2.2 0 110 4.4 2.2 2.2 0 010-4.4zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.4 2.6 4.4 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a></span><span>Society for Mining, Metallurgy &amp; Exploration</span></div>
   </div>
 </footer>
+<div class="cima" id="cima" role="dialog" aria-modal="true" aria-labelledby="cima-title" aria-hidden="true" tabindex="-1">
+  <div class="cima-bar"><div class="wrap cima-barin"><span class="cima-brand"><b>CIMA</b> 2027</span><button class="cima-x" type="button" data-cima-close aria-label="Cerrar la presentación"><span>Cerrar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+  <div class="cima-hero"><svg class="topo-bg a" viewBox="120 120 760 760" aria-hidden="true"><use href="#lk"/></svg><svg class="topo-bg b" viewBox="120 120 760 760" aria-hidden="true"><use href="#lk"/></svg>
+    <div class="wrap cima-herogrid">
+      <div class="cima-logo"><img src="img/cima-logo.webp" alt="Logo del CIMA: una montaña y un arco con un punto verde"></div>
+      <div class="cima-head">
+        <span class="cima-kicker">SME Student Chapter UNA Puno presenta</span>
+        <h2 id="cima-title">I Congreso Internacional de Minería en el Altiplano</h2>
+        <p class="cima-lema"><b>CIMA 2027</b> · Minería del futuro</p>
+        <ul class="cima-meta"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Del lunes 5 al jueves 8 de abril de 2027</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Universidad Nacional del Altiplano Puno</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 5a3 3 0 010 6M17 14a6 6 0 014 6"/></svg>Presencial</li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="cima-sec"><div class="wrap cima-two">
+    <div><h3>Qué es el CIMA</h3><p>Es el congreso que organiza el SME Student Chapter UNA Puno para reunir en Puno a estudiantes, docentes, profesionales, empresas e instituciones del sector minero. Un espacio académico y técnico para actualizarse y compartir investigación en minería, geología y metalurgia.</p></div>
+    <div class="cima-eje"><span>Eje temático</span><h3>Minería del futuro</h3><p>Cómo responde la actividad minera a la transición energética, la digitalización de las operaciones y las crecientes exigencias ambientales y sociales.</p></div>
+  </div></div>
+  <div class="cima-sec alt"><div class="wrap"><h3 class="cima-h">Qué incluirá</h3><ul class="cima-feats"><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span><div><h4>Conferencias magistrales</h4><p>Ponentes nacionales e internacionales sobre la minería del futuro.</p></div></li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><div><h4>Talleres especializados</h4><p>Sesiones prácticas para profundizar en un tema con especialistas.</p></div></li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 01-8 0V4zM8 6H4v1a4 4 0 004 4M16 6h4v1a4 4 0 01-4 4M12 13v4M8 20h8"/></svg></span><div><h4>Concurso de investigación</h4><p>Para estudiantes de pregrado, evaluado por un jurado especializado.</p></div></li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1-5h14l1 5M4 9a2.5 2.5 0 005 0 2.5 2.5 0 005 0 2.5 2.5 0 005 0M5 11v9h14v-9"/></svg></span><div><h4>Feria de exposición</h4><p>Un espacio para conocer proyectos, tecnologías y empresas del sector.</p></div></li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 5a3 3 0 010 6M17 14a6 6 0 014 6"/></svg></span><div><h4>Networking</h4><p>Encuentros para conocer a estudiantes, docentes y profesionales.</p></div></li></ul></div></div>
+  <div class="cima-sec"><div class="wrap cima-two">
+    <div><h3>Líneas temáticas</h3><ul class="cima-chips"><li>Planificación minera</li><li>Perforación y voladura</li><li>Exploración minera</li><li>Recuperación metalúrgica</li><li>Mantenimiento</li><li>Relaciones comunitarias</li><li>Medio ambiente</li></ul></div>
+    <div><h3>Dirigido a</h3><ul class="cima-for"><li>Estudiantes y docentes de ingeniería de minas, geológica, metalúrgica, ambiental y carreras afines.</li><li>Profesionales e investigadores del sector minero.</li><li>Empresas, contratistas, consultoras e instituciones públicas.</li></ul></div>
+  </div></div>
+  <div class="cima-sec alt cima-next"><div class="wrap">
+    <h3 class="cima-h">Qué sigue</h3>
+    <p>El programa con ponentes y horarios, las bases del concurso de investigación y la apertura de inscripciones se publicarán en esta web y en nuestras redes sociales. Síguenos para enterarte primero.</p>
+    <div class="cima-soc"><a href="https://www.facebook.com/p/SME-UNA-PUNO-Student-Chapter-100039449360019/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/sme_una_puno_sc/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/smestudentchapterunapuno/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.tiktok.com/@sme_una_puno" target="_blank" rel="noopener">TikTok</a></div>
+    <p class="cima-contact">Universidades, capítulos estudiantiles y empresas interesadas en participar pueden escribirnos a <a href="mailto:smestudentchapterunap@gmail.com">smestudentchapterunap@gmail.com</a>.</p>
+    <p class="cima-tag">#CIMA2027</p>
+  </div></div>
+  <div class="cima-foot"><div class="wrap"><span>I CIMA · Una iniciativa del SME Student Chapter UNA Puno</span><button class="btn btn-lime" type="button" data-cima-close>Volver a la web</button></div></div>
+</div>
 <div id="lb" role="dialog" aria-label="Imagen ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></div>
-<script src="main.js?v=20261203b"></script>
+<script src="main.js?v=20261203c"></script>
 </body>
 </html>

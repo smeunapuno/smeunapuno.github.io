@@ -102,3 +102,43 @@ document.querySelectorAll('.carousel').forEach(function(c){
   function u(){ n.classList.toggle('solid', window.scrollY>40); }
   window.addEventListener('scroll',u,{passive:true}); u();
 })();
+
+/* presentación del CIMA */
+(function(){
+  var p=document.getElementById('cima'); if(!p) return;
+  var last=null;
+  function focusables(){ return Array.prototype.slice.call(p.querySelectorAll('a[href],button')).filter(function(x){ return x.offsetParent!==null; }); }
+  function open(){
+    if(p.classList.contains('on')) return;
+    last=document.activeElement; p.classList.add('on'); p.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; p.scrollTop=0;
+    var x=p.querySelector('.cima-x'); if(x) x.focus();
+    if(location.hash!=='#cima'){ try{ history.replaceState(null,'',location.pathname+location.search+'#cima'); }catch(e){} }
+  }
+  function close(){
+    if(!p.classList.contains('on')) return;
+    p.classList.remove('on'); p.setAttribute('aria-hidden','true'); document.body.style.overflow='';
+    if(location.hash==='#cima'){ try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} }
+    if(last&&last.focus) last.focus();
+  }
+  document.addEventListener('click',function(e){
+    if(e.target.closest('[data-cima-close]')){ close(); return; }
+    if(p.contains(e.target)) return;
+    if(e.target.closest('[data-cima]')){ e.preventDefault(); open(); }
+  });
+  document.addEventListener('keydown',function(e){
+    var t=e.target;
+    if(!p.classList.contains('on')){
+      if((e.key==='Enter'||e.key===' ')&&t&&t.hasAttribute&&t.hasAttribute('data-cima')){ e.preventDefault(); open(); }
+      return;
+    }
+    if(e.key==='Escape'){ close(); return; }
+    if(e.key==='Tab'){
+      var f=focusables(); if(!f.length) return;
+      var a=f[0], z=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===a){ e.preventDefault(); z.focus(); }
+      else if(!e.shiftKey&&document.activeElement===z){ e.preventDefault(); a.focus(); }
+    }
+  });
+  window.addEventListener('hashchange',function(){ if(location.hash==='#cima') open(); else close(); });
+  if(location.hash==='#cima') open();
+})();
