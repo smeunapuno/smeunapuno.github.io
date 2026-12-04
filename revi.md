@@ -57,6 +57,11 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 - Mientras la zona exista, el Encuentro de Egresados no va en el carrusel de Inicio (para no repetirlo), pero sí en el de Actividades.
 - **Después del 5 de diciembre de 2026:** quitar la zona `.featured` de `index.html` y pasar el encuentro a "Lo que hicimos este año" en Actividades. La misma zona se puede reutilizar para el siguiente evento principal.
 
+## Registro de asistencia (Simposio Minero, 4 de diciembre de 2026)
+
+- `asistencia.html`: página sin enlace en el menú y con `noindex`, a la que llevan los QR de control (`?c=inicio|medio|final|prueba&k=código`). Envía el nombre a una aplicación web de Google Apps Script (constante `SCRIPT_URL`), que valida contra la lista de inscritos en una hoja de Google privada y registra la hora.
+- **Nunca subir al repositorio la lista de inscritos, los códigos de los QR ni el código de Apps Script con los códigos.** El repositorio es público.
+
 ## Tareas frecuentes
 
 **Agregar una actividad:** guardar el flyer en `img/` como WebP; copiar un `<article class="ev">` existente en `index.html` y en `actividades.html` (en ambos, dentro de `.track`); cambiar fecha, etiqueta, título, texto e imagen. Las actividades sin flyer van como `.card.soon` en "Próximamente".
