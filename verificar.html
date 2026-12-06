@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verificar certificado · SME UNA Puno</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14181d">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#0089d0;--lime:#bed62f;--ink:#16202b;--text:#3a4552;--muted:#66717e;--line:#dde4ec;--bg:#eef3f7;--card:#fff}
+  @media (prefers-color-scheme:dark){:root{--ink:#eef2f6;--text:#c4cdd7;--muted:#8f9aa7;--line:#26313d;--bg:#0e141b;--card:#17202a}}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;font:400 16px/1.55 'Roboto',system-ui,sans-serif;color:var(--text);background:var(--bg);display:flex;flex-direction:column}
+  header{background:#0a1d30;padding:14px 20px;display:flex;align-items:center;gap:12px}
+  header img{height:34px;width:auto}
+  header span{color:#fff;font:700 .85rem 'Roboto',sans-serif;letter-spacing:.08em}
+  header em{font-style:normal;color:var(--lime)}
+  main{flex:1;width:100%;max-width:620px;margin:0 auto;padding:28px 18px 40px}
+  .card{background:var(--card);border-radius:14px;padding:24px 22px;box-shadow:0 10px 28px rgba(16,32,48,.1);border-top:5px solid var(--lime)}
+  .card.bad{border-top-color:#c0392b}
+  .k{font:700 .74rem 'Roboto',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+  h1{font:700 1.7rem/1.15 'Alegreya',Georgia,serif;color:var(--ink);margin:.3rem 0 .4rem}
+  .sub{margin:0 0 1.2rem;color:var(--muted);font-size:.95rem}
+  label{display:block;font-weight:700;color:var(--ink);margin-bottom:.4rem}
+  input{width:100%;font:500 1.05rem 'Roboto',sans-serif;padding:.8rem .9rem;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-transform:uppercase;letter-spacing:.04em}
+  input:focus{outline:none;border-color:var(--blue)}
+  button{width:100%;margin-top:1rem;border:0;border-radius:10px;padding:.95rem;background:var(--lime);color:#17212b;font:700 1rem 'Alegreya',Georgia,serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+  .st{margin:0 0 .5rem;font:700 .95rem 'Roboto',sans-serif}
+  .st.ok{color:#1f9d55}.st.no{color:#c0392b}
+  .name{font:700 1.6rem/1.2 'Alegreya',Georgia,serif;color:var(--ink);margin:0 0 .3rem}
+  .meta{margin:0;color:var(--muted);font-size:.95rem}
+  .code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;font-size:.85rem;color:var(--muted)}
+  .cert{display:block;width:100%;height:auto;margin-top:1.2rem;border-radius:8px;border:1px solid var(--line)}
+  a{color:var(--blue)}
+  footer{text-align:center;font-size:.8rem;color:var(--muted);padding:0 16px 24px}
+</style>
+</head>
+<body>
+<header><img src="img/img01.png" alt="SME"><span>SME <em>UNA PUNO</em></span></header>
+<main>
+  <div class="card" id="card">
+    <div id="out"></div>
+    <form id="form" novalidate hidden>
+      <h1 id="fh">Verificar certificado</h1>
+      <label for="codigo">Código</label>
+      <input id="codigo" name="codigo" placeholder="SIM26-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <button type="submit">Verificar</button>
+    </form>
+  </div>
+</main>
+<footer>SME Student Chapter · Universidad Nacional del Altiplano – Puno</footer>
+<script>
+(function () {
+  var out = document.getElementById('out'), form = document.getElementById('form'),
+      input = document.getElementById('codigo'), card = document.getElementById('card');
+  var PATRON = /^[A-Z0-9]{2,8}-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
+
+  function limpiar(s) { return String(s || '').toUpperCase().replace(/\s+/g, '').trim(); }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+  function mostrarFormulario(valor) {
+    form.hidden = false;
+    document.getElementById('fh').hidden = !!valor;
+    if (valor) input.value = valor;
+  }
+
+  function invalido(codigo) {
+    card.classList.add('bad');
+    out.innerHTML = '<p class="st no">✕ Código no válido</p>';
+    mostrarFormulario(codigo);
+  }
+
+  function valido(c) {
+    card.classList.remove('bad');
+    out.innerHTML = '<p class="st ok">✓ Certificado válido</p>' +
+      '<div class="name">' + esc(c.nombre) + '</div>' +
+      '<p class="meta">' + esc(c.evento) + '<br>' + esc(c.fecha) + ' · ' + esc(c.organiza) + '</p>' +
+      '<p class="meta code">' + esc(c.codigo) + '</p>' +
+      (c.imagen ? '<img class="cert" src="' + esc(c.imagen) + '" alt="Certificado de ' + esc(c.nombre) + '">' : '');
+  }
+
+  function verificar(codigo) {
+    codigo = limpiar(codigo);
+    form.hidden = true;
+    if (!PATRON.test(codigo)) { invalido(codigo || '—'); return; }
+    out.innerHTML = '<p class="sub">Verificando…</p>';
+    fetch('certificados/' + encodeURIComponent(codigo) + '.json', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (c) { if (!c || c.codigo !== codigo) throw 0; valido(c); })
+      .catch(function () { invalido(codigo); });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var c = limpiar(input.value);
+    history.replaceState(null, '', '?c=' + encodeURIComponent(c));
+    verificar(c);
+  });
+
+  var inicial = new URLSearchParams(location.search).get('c');
+  if (inicial) verificar(inicial); else mostrarFormulario();
+})();
+</script>
+</body>
+</html>
