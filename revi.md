@@ -22,6 +22,7 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 | `styles.css` | Todo el estilo, incluida la portada animada (al final) |
 | `main.js` | Tema claro/oscuro, menú de celular, diapositivas, carruseles, visor de imágenes y portada animada |
 | `img/` | Imágenes en WebP (máximo unos 1200 píxeles de lado, calidad 80). Excepción: las fotos de la portada (`#hero`) van en HD, 1920 píxeles de ancho, calidad 82, con sufijo `-hd` |
+| `video/` | Videos en MP4 (H.264, con `faststart` para que empiecen a reproducirse sin descargarse completos). Mantenerlos livianos (pocos MB); `qori-wainakuna.mp4` pesa 4,5 MB |
 | `originals/` | Fotos originales en JPG. La web usa las copias en WebP de `img/` |
 | `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `icon-*.png` | Ícono con el logo del chapter |
 | `.nojekyll` | Evita que GitHub Pages procese el sitio con Jekyll |
@@ -43,6 +44,7 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 
 - `.slide` (diapositiva de portada), `.tile` (tarjeta azul), `.band-sand` / `.band-dark` (franjas con curvas del Titicaca de fondo), `.ev` (tarjeta de actividad con flyer y fecha en `.date`), `.card.soon` (actividad sin fecha), `.feat` (tarjeta grande con foto), `.imgcard` (tarjeta con foto en franja oscura), `.banner` (encabezado de páginas interiores), `.section` / `.section.alt`, `.split`, `.figure` (imagen con pie), `.price` (membresía), `.cta` (franja azul "¿Quieres ser parte?"), `.exp` (tarjeta de "Lo que hicimos": foto de portada con `.badge`, texto y miniaturas `.thumbs` que abren el visor).
 - Cualquier elemento con `data-full="img/…"` abre esa imagen en el visor.
+- **Video en una tarjeta `.exp`:** `<div class="cover video"><video controls playsinline preload="metadata" poster="img/….webp">…</video></div>`. La portada pasa a formato 4:5 (pensado para videos verticales) y no abre el visor. Ejemplo: Qori Wainakuna; el flyer queda como miniatura.
 - `.grid3.fill-center`: grilla de 3 columnas que centra la última fila cuando queda incompleta (se usa en las alianzas de Nosotros). Al agregar una alianza, añadir tarjeta y flyer al final de cada lista.
 - **Espacios para foto:** `<div class="ph">…<span class="ph-label">…Espacio para foto: …</span></div>`. Para poner la foto real, reemplazar todo el `div.ph` por `<img src="img/nombre.webp" alt="descripción">` dentro del mismo contenedor (`.bg`, `.img`, `.tile .img`, `.feat .bg`). En `.ph-box` reemplazar el bloque completo por una `figure.figure`.
 
