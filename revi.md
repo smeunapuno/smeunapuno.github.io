@@ -58,6 +58,8 @@ Sitio institucional del capítulo estudiantil de la Society for Mining, Metallur
 - `asistencia.html`: página sin enlace en el menú y con `noindex`, a la que llevan los QR de control (`?c=inicio|medio|final|prueba&k=código`). Envía el nombre a una aplicación web de Google Apps Script (constante `SCRIPT_URL`), que valida contra la lista de inscritos en una hoja de Google privada y registra la hora.
 - **Nunca subir al repositorio la lista de inscritos, los códigos de los QR ni el código de Apps Script con los códigos.** El repositorio es público.
 
+- Taller práctico de geomecánica (16 de diciembre de 2026, Mina Escuela): en el carrusel de Inicio y de Actividades. Después del 16 de diciembre, pasarlo a "Lo que hicimos este año" o a "Ponencias y talleres".
+
 ## Tareas frecuentes
 
 **Agregar una actividad:** guardar el flyer en `img/` como WebP; copiar un `<article class="ev">` existente en `index.html` y en `actividades.html` (en ambos, dentro de `.track`); cambiar fecha, etiqueta, título, texto e imagen. Las actividades sin flyer van como `.card.soon` en "Próximamente".
